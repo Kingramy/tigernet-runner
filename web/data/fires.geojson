@@ -1,74 +1,8 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-11-29T12:01:55.774434+00:00",
-  "total_features": 4733,
+  "generated_at": "2026-11-29T12:05:45.870054+00:00",
+  "total_features": 4732,
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.321,
-          36.7563
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261119_1155_01",
-        "timestamp": "2026-11-19T11:55:10.468000",
-        "regime": "DAY",
-        "classification": "ACTIVE_FLAMING_FRONT",
-        "directive": "GROUND UNIT INTERVENTION",
-        "estimated_area_km2": 12.1,
-        "pixel_count": 1,
-        "confidence": 0.999,
-        "peak_t39_K": 296.5,
-        "rate_of_rise_K_5min": 1.13
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          4.867,
-          36.7563
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261119_1155_02",
-        "timestamp": "2026-11-19T11:55:10.468000",
-        "regime": "DAY",
-        "classification": "NASCENT_IGNITION_CRITICAL",
-        "directive": "IMMEDIATE EVACUATION & AIR TANKER DISPATCH",
-        "estimated_area_km2": 12.1,
-        "pixel_count": 1,
-        "confidence": 0.744,
-        "peak_t39_K": 291.6,
-        "rate_of_rise_K_5min": 2.65
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.681,
-          36.7563
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261119_1155_03",
-        "timestamp": "2026-11-19T11:55:10.468000",
-        "regime": "DAY",
-        "classification": "ACTIVE_FLAMING_FRONT",
-        "directive": "GROUND UNIT INTERVENTION",
-        "estimated_area_km2": 12.1,
-        "pixel_count": 1,
-        "confidence": 0.997,
-        "peak_t39_K": 304.8,
-        "rate_of_rise_K_5min": 0.44
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
@@ -104127,6 +104061,50 @@
         "confidence": 0.97,
         "peak_t39_K": 297.6,
         "rate_of_rise_K_5min": 0.38
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.883,
+          36.7563
+        ]
+      },
+      "properties": {
+        "incident_id": "INC_20261129_1200_01",
+        "timestamp": "2026-11-29T12:00:09.437000",
+        "regime": "DAY",
+        "classification": "ACTIVE_FLAMING_FRONT",
+        "directive": "GROUND UNIT INTERVENTION",
+        "estimated_area_km2": 12.1,
+        "pixel_count": 1,
+        "confidence": 0.954,
+        "peak_t39_K": 297.3,
+        "rate_of_rise_K_5min": -0.44
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.009,
+          36.7563
+        ]
+      },
+      "properties": {
+        "incident_id": "INC_20261129_1200_02",
+        "timestamp": "2026-11-29T12:00:09.437000",
+        "regime": "DAY",
+        "classification": "ACTIVE_FLAMING_FRONT",
+        "directive": "GROUND UNIT INTERVENTION",
+        "estimated_area_km2": 12.1,
+        "pixel_count": 1,
+        "confidence": 0.956,
+        "peak_t39_K": 297.1,
+        "rate_of_rise_K_5min": -0.38
       }
     }
   ]
