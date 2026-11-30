@@ -1,8 +1,8 @@
 {
   "status": "OPERATIONAL",
-  "last_updated_utc": "2026-11-30T19:20:58.743009+00:00",
-  "latest_sensing_time": "2026-11-30T19:15:10.188000",
-  "total_historical_incidents": 3224,
+  "last_updated_utc": "2026-11-30T19:25:17.383917+00:00",
+  "latest_sensing_time": "2026-11-30T19:20:09.905000",
+  "total_historical_incidents": 3207,
   "total_nascent_alerts": 34,
   "active_regime": "NIGHT",
   "industrial_sites_monitored": 17,
