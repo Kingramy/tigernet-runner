@@ -1,74 +1,8 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-11-30T22:04:13.431037+00:00",
-  "total_features": 2911,
+  "generated_at": "2026-11-30T22:08:31.794346+00:00",
+  "total_features": 2908,
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.2623,
-          34.2317
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261120_2155_01",
-        "timestamp": "2026-11-20T21:55:10.942000",
-        "regime": "NIGHT",
-        "classification": "MAJOR_EXPANDING_WILDFIRE",
-        "directive": "REGIONAL PERIMETER CONTAINMENT",
-        "estimated_area_km2": 112.7,
-        "pixel_count": 9,
-        "confidence": 0.99,
-        "peak_t39_K": 287.1,
-        "rate_of_rise_K_5min": 0.47
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.4294,
-          34.2013
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261120_2155_02",
-        "timestamp": "2026-11-20T21:55:10.942000",
-        "regime": "NIGHT",
-        "classification": "ACTIVE_FLAMING_FRONT",
-        "directive": "GROUND UNIT INTERVENTION",
-        "estimated_area_km2": 62.6,
-        "pixel_count": 5,
-        "confidence": 0.993,
-        "peak_t39_K": 286.2,
-        "rate_of_rise_K_5min": -0.02
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.8238,
-          34.1254
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261120_2155_03",
-        "timestamp": "2026-11-20T21:55:10.942000",
-        "regime": "NIGHT",
-        "classification": "ACTIVE_FLAMING_FRONT",
-        "directive": "GROUND UNIT INTERVENTION",
-        "estimated_area_km2": 62.7,
-        "pixel_count": 5,
-        "confidence": 0.985,
-        "peak_t39_K": 287.1,
-        "rate_of_rise_K_5min": 0.28
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
