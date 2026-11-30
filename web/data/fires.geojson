@@ -1,30 +1,8 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-11-30T23:03:25.163477+00:00",
-  "total_features": 2853,
+  "generated_at": "2026-11-30T23:07:33.801632+00:00",
+  "total_features": 2852,
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.8238,
-          34.1254
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261120_2300_01",
-        "timestamp": "2026-11-20T23:00:09.079000",
-        "regime": "NIGHT",
-        "classification": "ACTIVE_FLAMING_FRONT",
-        "directive": "GROUND UNIT INTERVENTION",
-        "estimated_area_km2": 62.7,
-        "pixel_count": 5,
-        "confidence": 0.986,
-        "peak_t39_K": 286.1,
-        "rate_of_rise_K_5min": 0.32
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
