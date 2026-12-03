@@ -1,74 +1,8 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-03T05:25:12.951453+00:00",
-  "total_features": 734,
+  "generated_at": "2026-12-03T05:30:07.820659+00:00",
+  "total_features": 731,
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.215,
-          35.7938
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261123_0505_01",
-        "timestamp": "2026-11-23T05:05:08.535000",
-        "regime": "NIGHT",
-        "classification": "ACTIVE_FLAMING_FRONT",
-        "directive": "GROUND UNIT INTERVENTION",
-        "estimated_area_km2": 12.3,
-        "pixel_count": 1,
-        "confidence": 0.986,
-        "peak_t39_K": 290.0,
-        "rate_of_rise_K_5min": -2.86
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.215,
-          35.7938
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261123_0510_01",
-        "timestamp": "2026-11-23T05:10:08.254000",
-        "regime": "NIGHT",
-        "classification": "ACTIVE_FLAMING_FRONT",
-        "directive": "GROUND UNIT INTERVENTION",
-        "estimated_area_km2": 12.3,
-        "pixel_count": 1,
-        "confidence": 0.981,
-        "peak_t39_K": 289.0,
-        "rate_of_rise_K_5min": -0.95
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.215,
-          35.7938
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261123_0515_01",
-        "timestamp": "2026-11-23T05:15:07.973000",
-        "regime": "NIGHT",
-        "classification": "ACTIVE_FLAMING_FRONT",
-        "directive": "GROUND UNIT INTERVENTION",
-        "estimated_area_km2": 12.3,
-        "pixel_count": 1,
-        "confidence": 0.98,
-        "peak_t39_K": 288.9,
-        "rate_of_rise_K_5min": -0.95
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
