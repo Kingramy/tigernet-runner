@@ -1,7 +1,7 @@
 {
   "status": "OPERATIONAL",
-  "last_updated_utc": "2026-12-06T16:05:55.675436+00:00",
-  "latest_sensing_time": "2026-12-06T16:00:09.870000",
+  "last_updated_utc": "2026-12-06T16:09:58.080294+00:00",
+  "latest_sensing_time": "2026-12-06T16:05:09.742000",
   "total_historical_incidents": 48,
   "total_nascent_alerts": 2,
   "active_regime": "DAY",
