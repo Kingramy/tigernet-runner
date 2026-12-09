@@ -1,74 +1,8 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-09T11:23:27.047029+00:00",
-  "total_features": 29,
+  "generated_at": "2026-12-09T11:29:06.477653+00:00",
+  "total_features": 26,
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.883,
-          36.7563
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261129_1120_01",
-        "timestamp": "2026-11-29T11:20:09.280000",
-        "regime": "DAY",
-        "classification": "ACTIVE_FLAMING_FRONT",
-        "directive": "GROUND UNIT INTERVENTION",
-        "estimated_area_km2": 12.1,
-        "pixel_count": 1,
-        "confidence": 0.966,
-        "peak_t39_K": 296.9,
-        "rate_of_rise_K_5min": 0.05
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.009,
-          36.7563
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261129_1120_02",
-        "timestamp": "2026-11-29T11:20:09.280000",
-        "regime": "DAY",
-        "classification": "ACTIVE_FLAMING_FRONT",
-        "directive": "GROUND UNIT INTERVENTION",
-        "estimated_area_km2": 12.1,
-        "pixel_count": 1,
-        "confidence": 0.995,
-        "peak_t39_K": 298.0,
-        "rate_of_rise_K_5min": 0.85
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.681,
-          36.7563
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261129_1120_03",
-        "timestamp": "2026-11-29T11:20:09.280000",
-        "regime": "DAY",
-        "classification": "ACTIVE_FLAMING_FRONT",
-        "directive": "GROUND UNIT INTERVENTION",
-        "estimated_area_km2": 12.1,
-        "pixel_count": 1,
-        "confidence": 0.975,
-        "peak_t39_K": 300.4,
-        "rate_of_rise_K_5min": -0.12
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
