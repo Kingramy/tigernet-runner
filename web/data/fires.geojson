@@ -1,52 +1,8 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-09T11:55:08.087866+00:00",
-  "total_features": 17,
+  "generated_at": "2026-12-09T11:59:55.195897+00:00",
+  "total_features": 15,
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.883,
-          36.7563
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261129_1145_01",
-        "timestamp": "2026-11-29T11:45:11.489000",
-        "regime": "DAY",
-        "classification": "ACTIVE_FLAMING_FRONT",
-        "directive": "GROUND UNIT INTERVENTION",
-        "estimated_area_km2": 12.1,
-        "pixel_count": 1,
-        "confidence": 0.989,
-        "peak_t39_K": 297.3,
-        "rate_of_rise_K_5min": 0.66
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.009,
-          36.7563
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261129_1145_02",
-        "timestamp": "2026-11-29T11:45:11.489000",
-        "regime": "DAY",
-        "classification": "ACTIVE_FLAMING_FRONT",
-        "directive": "GROUND UNIT INTERVENTION",
-        "estimated_area_km2": 12.1,
-        "pixel_count": 1,
-        "confidence": 0.993,
-        "peak_t39_K": 298.1,
-        "rate_of_rise_K_5min": 1.04
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
