@@ -1,10 +1,10 @@
 {
   "status": "OPERATIONAL",
-  "last_updated_utc": "2026-12-13T14:54:35.238559+00:00",
-  "latest_sensing_time": "2026-12-13T14:45:11.108000",
+  "last_updated_utc": "2026-12-13T14:58:57.199532+00:00",
+  "latest_sensing_time": "2026-12-13T14:50:10.980000",
   "total_historical_incidents": 4,
   "total_nascent_alerts": 0,
-  "active_regime": "STANDBY",
+  "active_regime": "DAY",
   "industrial_sites_monitored": 17,
   "coverage_domain": {
     "lat_bounds": [
