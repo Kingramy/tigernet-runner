@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-18T22:04:01.619959+00:00",
-  "total_features": 13,
+  "generated_at": "2026-12-18T22:08:31.559582+00:00",
+  "total_features": 14,
   "features": [
     {
       "type": "Feature",
@@ -287,6 +287,28 @@
         "confidence": 0.998,
         "peak_t39_K": 314.8,
         "rate_of_rise_K_5min": -2.51
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.5183,
+          36.7891
+        ]
+      },
+      "properties": {
+        "incident_id": "INC_20261218_2200_01",
+        "timestamp": "2026-12-18T22:00:09.753000",
+        "regime": "NIGHT",
+        "classification": "MAJOR_EXPANDING_WILDFIRE",
+        "directive": "REGIONAL PERIMETER CONTAINMENT",
+        "estimated_area_km2": 97.1,
+        "pixel_count": 8,
+        "confidence": 0.98,
+        "peak_t39_K": 310.0,
+        "rate_of_rise_K_5min": 4.04
       }
     }
   ]
