@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-28T11:54:28.981466+00:00",
-  "total_features": 24,
+  "generated_at": "2026-12-28T11:58:51.501497+00:00",
+  "total_features": 25,
   "features": [
     {
       "type": "Feature",
@@ -529,6 +529,28 @@
         "confidence": 0.838,
         "peak_t39_K": 292.6,
         "rate_of_rise_K_5min": 1.61
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.061,
+          36.7563
+        ]
+      },
+      "properties": {
+        "incident_id": "INC_20261228_1150_01",
+        "timestamp": "2026-12-28T11:50:09.554000",
+        "regime": "DAY",
+        "classification": "NASCENT_IGNITION_CRITICAL",
+        "directive": "IMMEDIATE EVACUATION & AIR TANKER DISPATCH",
+        "estimated_area_km2": 12.1,
+        "pixel_count": 1,
+        "confidence": 0.879,
+        "peak_t39_K": 293.0,
+        "rate_of_rise_K_5min": 1.58
       }
     }
   ]
