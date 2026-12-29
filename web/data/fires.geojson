@@ -1,74 +1,8 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-29T00:17:46.728267+00:00",
-  "total_features": 11,
+  "generated_at": "2026-12-29T03:33:31.558576+00:00",
+  "total_features": 8,
   "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.471,
-          36.7854
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261219_0030_01",
-        "timestamp": "2026-12-19T00:30:09.521000",
-        "regime": "NIGHT",
-        "classification": "NASCENT_IGNITION_CRITICAL",
-        "directive": "IMMEDIATE EVACUATION & AIR TANKER DISPATCH",
-        "estimated_area_km2": 36.4,
-        "pixel_count": 3,
-        "confidence": 0.999,
-        "peak_t39_K": 289.8,
-        "rate_of_rise_K_5min": 13.64
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.471,
-          36.8146
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261219_0035_01",
-        "timestamp": "2026-12-19T00:35:09.393000",
-        "regime": "NIGHT",
-        "classification": "ACTIVE_FLAMING_FRONT",
-        "directive": "GROUND UNIT INTERVENTION",
-        "estimated_area_km2": 12.1,
-        "pixel_count": 1,
-        "confidence": 1.0,
-        "peak_t39_K": 291.3,
-        "rate_of_rise_K_5min": 1.44
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          7.471,
-          36.8146
-        ]
-      },
-      "properties": {
-        "incident_id": "INC_20261219_0040_01",
-        "timestamp": "2026-12-19T00:40:09.265000",
-        "regime": "NIGHT",
-        "classification": "ACTIVE_FLAMING_FRONT",
-        "directive": "GROUND UNIT INTERVENTION",
-        "estimated_area_km2": 12.1,
-        "pixel_count": 1,
-        "confidence": 1.0,
-        "peak_t39_K": 286.8,
-        "rate_of_rise_K_5min": -4.27
-      }
-    },
     {
       "type": "Feature",
       "geometry": {
